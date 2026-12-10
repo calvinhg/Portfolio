@@ -17,4 +17,4 @@ The site text is in `src/data.js`.
 
 ## Deployment
 
-Pushing to `main` builds and deploys the site to GitHub Pages with GitHub Actions.
+Pushing to `master` builds and deploys the site to GitHub Pages with GitHub Actions.
