@@ -9,7 +9,7 @@ export default createTheme({
   },
   typography: {
     fontFamily: font,
-    h1: { fontWeight: 800, fontSize: 'clamp(4rem, 18vw, 10rem)', lineHeight: 0.9, letterSpacing: '-0.04em' },
+    h1: { fontWeight: 800, fontSize: 'clamp(4rem, 18vw, 10rem)', lineHeight: 0.9, letterSpacing: '-0.02em' },
     h2: { fontWeight: 600, fontSize: '1.75rem' },
     h3: { fontWeight: 600, fontSize: '1.25rem' },
     button: { textTransform: 'none', fontWeight: 600 },

@@ -13,6 +13,7 @@ export default function App() {
       <Box component="header">
         <Typography variant="h1" color="primary">{profile.name}</Typography>
         <Typography sx={{ mt: 4, maxWidth: '32ch', fontSize: '1.5rem' }}>{profile.intro}</Typography>
+        <Typography sx={{ mt: 4, maxWidth: '64ch' }}>{profile.text}</Typography>
         <Stack direction="row" spacing={1.5} useFlexGap flexWrap="wrap" sx={{ mt: 4 }}>
           {links.map(([label, href]) => (
             <Button key={label} variant="outlined" href={href}>{label}</Button>
